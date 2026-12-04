@@ -48,7 +48,7 @@ int main() {
     AlgebraicCalculator::display_menu();
 
     int raw_choice = AlgebraicCalculator::get_secure_input<int>("");
-    CalculatorOp operation = (raw_choice == 1 || raw_choice ==2) ? static_cast<CalculatorOp>(raw_choice): CalculatorOp::UNKNOWN;    //if and else == ?:
+    CalculatorOp operation = (raw_choice == 1 || raw_choice ==2) ? static_cast<CalculatorOp>(raw_choice): CalculatorOp::UNKNOWN;  
 
 
     switch (operation)  {
@@ -71,7 +71,7 @@ int main() {
     case CalculatorOp::UNKNOWN:
 
     default:
-        std::cerr << "Pipeline Error: Absolute invalid operation token specified.\n";
+        std::cerr << "Error: Absolute invalid operation token specified.\n";
         return 1;
 }
 
