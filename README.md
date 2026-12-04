@@ -1,26 +1,25 @@
-# C++ Advanced Calculation Architecture
+ C++ Advanced Calculation Architecture
 Systemic Categorization: High-Performance Vector Processing & Multi-Dimensional Geometry Solver  
 Language Environment: C++ Standard Library  
-Development Paradigm: Object-Oriented Scripting & Systemic Computational Performance Optimization  
+Development Paradigm: Core mathematical foundations for my upcoming multi-agent crowd tracking and autonomous navigation simulations 
 
 	
-	Project Overview & Academic Statement
+Project Overview and Academic Statement:
 
-This repository contains high-performance math frameworks engineered to execute multi-dimensional geometric parsing and linear vector tracking. Designed to showcase strong fundamentals in algorithmic execution, accurate spatial formulas, and precise memory management routines, these systems lay the foundation for subsequent complex simulations, including multi-agent crowd tracking loops and independent robotic navigation logic.
+A collection of standalone C++ math and systems utilities built from scratch to practice modern C++ (`enum class`, `template <typename T>`, `noexcept`, `std::function`), input stream validation, and 3D spatial geometry without external libraries.
 
-	Core Engineering & Algorithmic Highlights
+3D Vector & Geometry Solver (`AcademicCalculation.cpp`):
 
-	3D Vector Geometry Parser (`AcademicCalculation.cpp` / `AdvancedMathCalculation.cpp`)
-1) Multi-Dimensional Coordinate Mapping: Formulated custom calculation arrays designed to map spatial data across three-dimensional Euclidean domains ($X, Y, Z$ grids).
-2) Distance Evaluation Matrices: Engineered a modular 3D spatial mapping formula ($d = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}$) optimizing floating-point variables for swift execution passes.
+1) 3D Coordinate Input & Mapping: Handled three-dimensional spatial coordinates (`x1, y1, z1` and `x2, y2, z2`) using double-precision floating-point variables across Euclidean `X, Y, Z` axes.
+2) 3D Euclidean Distance Formula: Implemented the 3D spatial distance formula $d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$ using `<cmath>` (`std::sqrt` and `std::pow`) for accurate, fast execution.
 
-	Performance Metric Tracker & Framework Scaling
+	
+3D Vector & Geometry Solver (`AcademicCalculation.cpp`):
 
-1) Temporal Tracking Metrics: Scripted real-time processing performance loops converting frames-per-second (FPS) intervals dynamically against structural millisecond markers.
-2) Algorithmic Safeguards: Implemented conditional logical filters to completely prevent runtime compilation errors, arithmetic exceptions, and division-by-zero anomalies during system stress metrics.
+1) 3D Euclidean Distance (`calculate3DDistance`): Implemented double-precision spatial distance calculations ($d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$) using `<cmath>` routines (`std::sqrt`, `std::pow`).
+2) Frame-Rate & Timing Converter (`calculateFPS`): Wrote a millisecond-to-FPS conversion helper with a zero/negative-input guard (`if (msPerFrame <= 0) return 0;`) to prevent division-by-zero errors.
 
-	Polymorphic Function-Pointer Engine (`AdvancedMathCalculation.cpp`)
+Algebraic Calculator Engine (`AdvancedMathCalculation.cpp`):
 
-1) Generic Template Invariant Processing: Utilizes C++ templates (`template <typename T>`) alongside standard numeric streams to enforce robust, compile-time type-safety constraints during intensive calculations.
-2) Functional Decoupling via Pointers: Implemented dynamic function pointers (`std::function<double(double, double)>`) bound directly to custom math lambdas and static formulas, minimizing conditional branching overhead.
-3) Deterministic Exception Sandboxing: Scripted custom fail-safe state evaluations using stream clear sequences (`std::cin.clear()`) and stream numeric limits arrays to purge invalid runtime string payloads without throwing catastrophic thread errors.
+1) Generic Input Validation (`template <typename T>`): Built a reusable templated input helper (`get_secure_input<int>` and `get_secure_input<double>`) using `std::cin.clear()` and `std::numeric_limits` to reject invalid entries without breaking the input stream.
+2) Type-Safe Operation Dispatch (`enum class CalculatorOp`, `std::function`): Mapped menu choices to strongly typed `enum class` states and bound `std::function<double(double, double)>` pointers directly to `noexcept` algebraic formula methods (`(a + b)^2` and `(a - b)^2`).
